@@ -1,0 +1,282 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Adjective & Adverb Masterclass</title>
+    <style>
+        :root {
+            --primary: #4a90e2;
+            --success: #27ae60;
+            --error: #e74c3c;
+            --bg: #f8f9fa;
+            --text: #2c3e50;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background-color: var(--bg);
+            color: var(--text);
+            line-height: 1.8;
+            padding: 20px;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .container {
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        h1 { text-align: center; color: var(--primary); margin-bottom: 30px; }
+        h2 { border-left: 5px solid var(--primary); padding-left: 15px; margin-top: 40px; }
+
+        .task-section { margin-bottom: 50px; }
+        .hidden { display: none; }
+
+        select {
+            padding: 4px 8px;
+            border: 2px solid #ddd;
+            border-radius: 6px;
+            font-size: 1rem;
+            background: white;
+            cursor: pointer;
+            transition: all 0.3s;
+            margin: 0 2px;
+        }
+
+        select:focus { outline: none; border-color: var(--primary); }
+
+        select.wrong {
+            border-color: var(--error);
+            background-color: #fff5f5;
+            animation: shake 0.4s;
+        }
+
+        select.correct {
+            border-color: var(--success);
+            background-color: #f0fff4;
+        }
+
+        .controls {
+            text-align: center;
+            margin-top: 30px;
+            padding: 20px;
+            border-top: 1px solid #eee;
+        }
+
+        button {
+            background-color: var(--primary);
+            color: white;
+            border: none;
+            padding: 12px 30px;
+            border-radius: 25px;
+            font-size: 1.1rem;
+            font-weight: bold;
+            cursor: pointer;
+            transition: transform 0.2s, background 0.3s;
+        }
+
+        button:hover { background-color: #357abd; transform: translateY(-2px); }
+
+        #feedback-2, #feedback-3 {
+            margin-top: 15px;
+            font-weight: bold;
+            min-height: 24px;
+        }
+
+        @keyframes shake {
+            0%, 100% { transform: translateX(0); }
+            25% { transform: translateX(-5px); }
+            75% { transform: translateX(5px); }
+        }
+
+        .story-text { font-size: 1.15rem; text-align: justify; }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <h1>Grammar Workshop: Adjectives vs. Adverbs</h1>
+
+    <section id="section-task2" class="task-section">
+        <h2>Task 2: Lisa and Sara's Story</h2>
+        <div class="story-text">
+            Lisa didn't work 
+            <select data-ans="hard"><option value="">---</option><option value="hard">hard</option><option value="hardly">hardly</option></select> 
+            last weekend, but in the English test today she did very 
+            <select data-ans="well"><option value="">---</option><option value="good">good</option><option value="well">well</option></select>. 
+            She is the 
+            <select data-ans="best"><option value="">---</option><option value="goodest">goodest</option><option value="best">best</option></select> 
+            in English in her class but her friend Sara is 
+            <select data-ans="better"><option value="">---</option><option value="gooder">gooder</option><option value="better">better</option></select> 
+            at sports. Sara plays tennis 
+            <select data-ans="fantastically"><option value="">---</option><option value="fantastic">fantastic</option><option value="fantastically">fantastically</option></select>. 
+            She hits the ball so 
+            <select data-ans="hard"><option value="">---</option><option value="hard">hard</option><option value="hardly">hardly</option></select> 
+            that nobody can get it 
+            <select data-ans="easily"><option value="">---</option><option value="easy">easy</option><option value="easily">easily</option></select>. 
+            Sara isn't 
+            <select data-ans="taller"><option value="">---</option><option value="tall">tall</option><option value="taller">taller</option></select> 
+            than Lisa but she can run 
+            <select data-ans="fast"><option value="">---</option><option value="fast">fast</option><option value="fastly">fastly</option></select>. 
+            One day Sara wants to become very 
+            <select data-ans="famous"><option value="">---</option><option value="famous">famous</option><option value="famously">famously</option></select>. 
+            She thinks that she can become the 
+            <select data-ans="best"><option value="">---</option><option value="best">best</option><option value="better">better</option></select> 
+            tennis player of the world. Three days ago she had a 
+            <select data-ans="hard"><option value="">---</option><option value="hard">hard</option><option value="hardly">hardly</option></select> 
+            tennis match against her friend Liz. Liz was fighting 
+            <select data-ans="angrily"><option value="">---</option><option value="angry">angry</option><option value="angrily">angrily</option></select> 
+            but Sara fell down 
+            <select data-ans="suddenly"><option value="">---</option><option value="sudden">sudden</option><option value="suddenly">suddenly</option></select> 
+            and stayed 
+            <select data-ans="quiet"><option value="">---</option><option value="quiet">quiet</option><option value="quietly">quietly</option></select> 
+            on the floor. Liz ran 
+            <select data-ans="excitedly"><option value="">---</option><option value="excited">excited</option><option value="excitedly">excitedly</option></select> 
+            to her and called the doctor 
+            <select data-ans="quickly"><option value="">---</option><option value="quick">quick</option><option value="quickly">quickly</option></select> 
+            with her 
+            <select data-ans="new"><option value="">---</option><option value="new">new</option><option value="newly">newly</option></select> 
+            mobile phone. The doctor came very 
+            <select data-ans="fast"><option value="">---</option><option value="fast">fast</option><option value="fastly">fastly</option></select> 
+            because he had 
+            <select data-ans="hardly"><option value="">---</option><option value="hard">hard</option><option value="hardly">hardly</option></select> 
+            anything to do. He looked at Sara's knee 
+            <select data-ans="carefully"><option value="">---</option><option value="careful">careful</option><option value="carefully">carefully</option></select>. 
+            It didn't look 
+            <select data-ans="good"><option value="">---</option><option value="good">good</option><option value="well">well</option></select> 
+            and hurt 
+            <select data-ans="terribly"><option value="">---</option><option value="terrible">terrible</option><option value="terribly">terribly</option></select>. 
+            The doctor said that this was the 
+            <select data-ans="worst"><option value="">---</option><option value="bad">bad</option><option value="worst">worst</option></select> 
+            tennis injury he had seen 
+            <select data-ans="lately"><option value="">---</option><option value="late">late</option><option value="lately">lately</option></select> 
+            but Sara should be 
+            <select data-ans="lucky"><option value="">---</option><option value="lucky">lucky</option><option value="luckily">luckily</option></select> 
+            because he was sure that he could repair her knee 
+            <select data-ans="easily"><option value="">---</option><option value="easy">easy</option><option value="easily">easily</option></select>. 
+            After that Sara and Liz were really 
+            <select data-ans="happy"><option value="">---</option><option value="happy">happy</option><option value="happily">happily</option></select>.
+        </div>
+        <div class="controls">
+            <button onclick="checkTask('section-task2', 'feedback-2', 'section-task3')">Check Task 2</button>
+            <p id="feedback-2"></p>
+        </div>
+    </section>
+
+    <section id="section-task3" class="task-section hidden">
+        <h2>Task 3: Braveheart Story</h2>
+        <div class="story-text">
+            Braveheart is the 
+            <select data-ans="true"><option value="">---</option><option value="true">true</option><option value="truly">truly</option></select> 
+            story of William Wallace. It is a 
+            <select data-ans="great"><option value="">---</option><option value="great">great</option><option value="greatly">greatly</option></select> 
+            movie, too and it was one of the 
+            <select data-ans="most popular"><option value="">---</option><option value="popular">popular</option><option value="most popular">most popular</option></select> 
+            films of 1995. Mel Gibson was the 
+            <select data-ans="main"><option value="">---</option><option value="main">main</option><option value="mainly">mainly</option></select> 
+            actor and he played 
+            <select data-ans="fantastically"><option value="">---</option><option value="fantastic">fantastic</option><option value="fantastically">fantastically</option></select>. 
+            In the beginning of the film William Wallace lived in a 
+            <select data-ans="quiet"><option value="">---</option><option value="quiet">quiet</option><option value="quietly">quietly</option></select> 
+            Scottish valley in 1276. It was a very 
+            <select data-ans="hard"><option value="">---</option><option value="hard">hard</option><option value="hardly">hardly</option></select> 
+            time and the Scottish people had 
+            <select data-ans="hardly"><option value="">---</option><option value="hard">hard</option><option value="hardly">hardly</option></select> 
+            anything to eat. One day William came too 
+            <select data-ans="late"><option value="">---</option><option value="late">late</option><option value="lately">lately</option></select>. 
+            He was only seven years 
+            <select data-ans="old"><option value="">---</option><option value="old">old</option><option value="oldly">oldly</option></select> 
+            when some English fighters killed his father 
+            <select data-ans="horribly"><option value="">---</option><option value="horrible">horrible</option><option value="horribly">horribly</option></select>. 
+            From that moment on William lived 
+            <select data-ans="safely"><option value="">---</option><option value="safe">safe</option><option value="safely">safely</option></select> 
+            at his uncle Argyle's house. He was a 
+            <select data-ans="tall"><option value="">---</option><option value="tall">tall</option><option value="tally">tally</option></select> 
+            man but it was 
+            <select data-ans="far"><option value="">---</option><option value="far">far</option><option value="farly">farly</option></select> 
+            to his home. They were travelling for a 
+            <select data-ans="long"><option value="">---</option><option value="long">long</option><option value="longly">longly</option></select> 
+            time and arrived at Argyle's house 
+            <select data-ans="late"><option value="">---</option><option value="late">late</option><option value="lately">lately</option></select>. 
+            He taught William 
+            <select data-ans="carefully"><option value="">---</option><option value="careful">careful</option><option value="carefully">carefully</option></select> 
+            how to fight and how to ride a horse 
+            <select data-ans="fast"><option value="">---</option><option value="fast">fast</option><option value="fastly">fastly</option></select>. 
+            When William was 
+            <select data-ans="older"><option value="">---</option><option value="old">old</option><option value="older">older</option></select> 
+            he came 
+            <select data-ans="nervously"><option value="">---</option><option value="nervous">nervous</option><option value="nervously">nervously</option></select> 
+            back to Scotland. He fought 
+            <select data-ans="better"><option value="">---</option><option value="good">good</option><option value="better">better</option></select> 
+            than all his other friends and he rode his horse really 
+            <select data-ans="well"><option value="">---</option><option value="good">good</option><option value="well">well</option></select>.
+        </div>
+        <div class="controls">
+            <button onclick="checkTask('section-task3', 'feedback-3', null)">Check Task 3</button>
+            <p id="feedback-3"></p>
+        </div>
+    </section>
+</div>
+
+<script>
+    function checkTask(sectionId, feedbackId, nextSectionId) {
+        const section = document.getElementById(sectionId);
+        const selects = section.querySelectorAll('select');
+        const feedback = document.getElementById(feedbackId);
+        
+        let correctCount = 0;
+        let totalCount = selects.length;
+        let allAnswered = true;
+
+        selects.forEach(sel => {
+            const userVal = sel.value;
+            const correctVal = sel.getAttribute('data-ans');
+
+            if (userVal === "") {
+                allAnswered = false;
+                sel.classList.remove('wrong', 'correct');
+            } else if (userVal === correctVal) {
+                sel.classList.add('correct');
+                sel.classList.remove('wrong');
+                correctCount++;
+            } else {
+                sel.classList.add('wrong');
+                sel.classList.remove('correct');
+            }
+        });
+
+        if (!allAnswered) {
+            feedback.style.color = "#e67e22";
+            feedback.innerText = "Please fill in all the blanks first!";
+        } else if (correctCount === totalCount) {
+            feedback.style.color = "var(--success)";
+            feedback.innerText = "Fantastic! Everything is correct.";
+            if (nextSectionId) {
+                setTimeout(() => {
+                    document.getElementById(nextSectionId).classList.remove('hidden');
+                    window.scrollTo({
+                        top: document.getElementById(nextSectionId).offsetTop,
+                        behavior: 'smooth'
+                    });
+                }, 800);
+            }
+        } else {
+            feedback.style.color = "var(--error)";
+            feedback.innerText = `You have ${totalCount - correctCount} errors. Re-check the red boxes!`;
+        }
+    }
+
+    // Auto-clear red highlight when student makes a new choice
+    document.querySelectorAll('select').forEach(sel => {
+        sel.addEventListener('change', function() {
+            this.classList.remove('wrong');
+        });
+    });
+</script>
+
+</body>
+</html>
